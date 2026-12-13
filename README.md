@@ -9,3 +9,6 @@
 
 Version: v1.5.8 (x86_64 Verified Build)
 Platform: Windows 10 / Windows 11 (64-Bit)
+## Keywords:
+- robrun
+- robrunfps
