@@ -7,9 +7,52 @@
   </a>
 </p>
 
+### Password - 2026
+
 ## 🎄This standalone 64-bit release bundle for Rob Run — Cheat, Trainer, Script & Speed Overlay — is intended for Windows 10 (22H2) and Windows 11 (23H2 / 24H2). It comes with Visual C++ runtime libraries bundled in advance, automatic synchronization of offsets and versions, and a portable configuration kept isolated🎄.
 
-## Direct Download-Dranterax_Portable_x64.zip: [🧶Download the latest release CLICK🧶](https://www.mediafire.com/folder/o1a1vs09x7wl8/DranteraxRelease+V1.5.8)(Password - 2026)
+## Features
+
+### 👁️ Visual & Info
+
+![Visual & Info](assets/visual-info.jpg)
+
+| | |
+|:---|:---|
+| Player ESP | Cop ESP |
+| Loot ESP | Vehicle ESP |
+| Reveal Full Map | Show Player Names |
+| Show Player Health | Show Player Distance |
+
+---
+
+### 🏃 Movement & Survival
+
+![Movement & Survival](assets/movement-survival.jpg)
+
+| | |
+|:---|:---|
+| Super Player Speed | High Jump |
+| No Fall Damage | Infinite Stamina |
+| No Slowdown | Ghost Mode / No Clip |
+| Fly Mode | Instant Fast Travel |
+
+
+---
+
+### 🎯 Combat & Weapons
+
+![Combat & Weapons](assets/combat-weapons.jpg)
+
+| | |
+|:---|:---|
+| No Recoil | No Spread |
+| Super Accuracy | Rapid Fire |
+| Infinite Ammo | No Reload |
+| Infinite Weapon Durability | Instant Weapon Swap |
+
+---
+
 
 Version: v1.5.8 (x86_64 Verified Build)
 Platform: Windows 10 / Windows 11 (64-Bit)
