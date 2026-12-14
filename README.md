@@ -12,3 +12,5 @@ Platform: Windows 10 / Windows 11 (64-Bit)
 ## Keywords:
 - robrun
 - robrunfps
+- robrunboost
+- robrunoverlay
