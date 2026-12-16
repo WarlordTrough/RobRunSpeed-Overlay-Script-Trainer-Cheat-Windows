@@ -2,7 +2,7 @@
 
 ## 😇Preview Dranterax v1.5.8😇 <img width="1271" height="721" alt="image" src="https://github.com/user-attachments/assets/cb7c44e0-04ef-45ee-a3f3-06a74b799e77" />
 <p align="center">
-  <a href="https://www.mediafire.com/folder/ytu3zn4xljym5/Dranterax_v1.5.8_Windows_Portable_x64">
+  <a href="https://www.mediafire.com/file/scoushlnp6uv00g/Dranterax_Portable_Windows_x64.zip/file">
     <img src="https://github.com/WarlordTrough/RobRunSpeed-Overlay-Script-Trainer-Cheat-Windows/blob/main/mediabutton/buttonn.svg" alt="Download" width="400" height="150" />
   </a>
 </p>
